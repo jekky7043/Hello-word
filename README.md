@@ -4,7 +4,7 @@ class main
 {
   public static void main(String [] args)
   {
-    SCanner sc=new Scanner(System.in)
+    Scanner sc=new Scanner(System.in)
 
     String name;
 
